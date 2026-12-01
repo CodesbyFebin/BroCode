@@ -27,7 +27,7 @@
     "linkinator": "7.6.1"
   },
   "overrides": {
-    "glob": "^14.0.3",
+    "glob": "^14.0.7",
     "minimatch": "^11.0.4"
   }
 }
